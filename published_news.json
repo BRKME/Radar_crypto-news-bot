@@ -1,40 +1,5 @@
 [
   {
-    "title": "North Korea Moves $247 Million of Binance Hack Loot Through Bitcoin Mixers",
-    "link": "https://decrypt.co/383844/north-korea-247-million-binance-hack-bitcoin-mixers",
-    "published_date": "2026-11-24T02:24:13.854511"
-  },
-  {
-    "title": "Binance hackers push $247 million through transactions designed to cloud the source",
-    "link": "https://www.coindesk.com/business/2026/11/23/binance-hackers-push-usd247-million-through-transactions-designed-to-cloud-the-source",
-    "published_date": "2026-11-24T02:24:14.810491"
-  },
-  {
-    "title": "Cathie Wood's ARK Invest pulls the plug on two planned crypto ETFs",
-    "link": "https://www.coindesk.com/business/2026/11/23/cathie-wood-s-ark-invest-pulls-the-plug-on-two-planned-crypto-etfs",
-    "published_date": "2026-11-24T02:24:15.720879"
-  },
-  {
-    "title": "Eric Trump-backed American Bitcoin secures $150 million loan against its bitcoin",
-    "link": "https://www.coindesk.com/business/2026/11/23/eric-trump-backed-american-bitcoin-secures-usd150-million-loan-against-its-bitcoin",
-    "published_date": "2026-11-24T02:24:16.590346"
-  },
-  {
-    "title": "Bitcoin Rallies, Anthropic Sinks as Nvidia Surges 35% on Jensen Huang’s Return",
-    "link": "https://decrypt.co/383801/bitcoin-rallies-anthropic-sinks-as-nvidia-surges-35-on-jensen-huangs-return",
-    "published_date": "2026-11-24T02:24:17.075908"
-  },
-  {
-    "title": "U.S. seeks $1.1 billion seized in Binance hack as North Korean funds keep moving",
-    "link": "https://www.coindesk.com/policy/2026/11/24/u-s-seeks-usd1-1-billion-seized-in-binance-hack-as-north-korean-funds-keep-moving",
-    "published_date": "2026-11-24T12:41:43.804669"
-  },
-  {
-    "title": "U.S. CFTC sets policies on event contract data, using crypto to check financial boxes",
-    "link": "https://www.coindesk.com/policy/2026/11/23/u-s-cftc-sets-policies-on-event-contract-data-using-crypto-to-check-financial-boxes",
-    "published_date": "2026-11-24T12:41:44.866250"
-  },
-  {
     "title": "Coldcard Bitcoin Exploit, Revisited: How a Hidden Flaw Survived Years of Audits",
     "link": "https://decrypt.co/383930/coldcard-bitcoin-exploit-how-hidden-flaw-survived-years-audits",
     "published_date": "2026-11-24T22:48:33.856827"
@@ -93,5 +58,25 @@
     "title": "U.S. Senate committee advances CFTC nominees to final vote",
     "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
     "published_date": "2026-12-01T00:38:06.045612"
+  },
+  {
+    "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+    "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "published_date": "2026-12-01T16:44:38.213539"
+  },
+  {
+    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+    "published_date": "2026-12-01T16:44:40.287179"
+  },
+  {
+    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+    "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+    "published_date": "2026-12-01T16:44:41.226635"
+  },
+  {
+    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+    "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+    "published_date": "2026-12-01T16:44:42.162718"
   }
 ]
