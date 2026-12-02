@@ -1,15 +1,5 @@
 [
   {
-    "title": "Coldcard Bitcoin Exploit, Revisited: How a Hidden Flaw Survived Years of Audits",
-    "link": "https://decrypt.co/383930/coldcard-bitcoin-exploit-how-hidden-flaw-survived-years-audits",
-    "published_date": "2026-11-24T22:48:33.856827"
-  },
-  {
-    "title": "Justice Department Moves to Forfeit $1.1B in USDC From North Korea's Binance Hack",
-    "link": "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack",
-    "published_date": "2026-11-24T22:48:34.511041"
-  },
-  {
     "title": "EU proposes $54.7 billion fund for AI, quantum startups alongside post-quantum security push",
     "link": "https://www.coindesk.com/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push",
     "published_date": "2026-11-25T15:49:43.489499"
@@ -78,5 +68,20 @@
     "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
     "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
     "published_date": "2026-12-01T16:44:42.162718"
+  },
+  {
+    "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+    "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+    "published_date": "2026-12-02T14:11:54.412864"
+  },
+  {
+    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+    "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+    "published_date": "2026-12-02T14:11:55.510350"
+  },
+  {
+    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+    "published_date": "2026-12-02T14:11:56.462393"
   }
 ]
