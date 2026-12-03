@@ -1,25 +1,5 @@
 [
   {
-    "title": "EU proposes $54.7 billion fund for AI, quantum startups alongside post-quantum security push",
-    "link": "https://www.coindesk.com/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push",
-    "published_date": "2026-11-25T15:49:43.489499"
-  },
-  {
-    "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-    "link": "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
-    "published_date": "2026-11-26T05:36:39.896047"
-  },
-  {
-    "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-    "link": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-    "published_date": "2026-11-26T15:52:26.656428"
-  },
-  {
-    "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-    "link": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-    "published_date": "2026-11-26T15:52:27.384908"
-  },
-  {
     "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
     "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
     "published_date": "2026-11-27T00:07:25.155901"
@@ -83,5 +63,30 @@
     "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
     "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
     "published_date": "2026-12-02T14:11:56.462393"
+  },
+  {
+    "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+    "published_date": "2026-12-03T16:42:06.738472"
+  },
+  {
+    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+    "published_date": "2026-12-03T16:42:07.464313"
+  },
+  {
+    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+    "published_date": "2026-12-03T16:42:09.087135"
+  },
+  {
+    "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+    "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+    "published_date": "2026-12-03T16:42:09.718755"
+  },
+  {
+    "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+    "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "published_date": "2026-12-03T16:42:11.301250"
   }
 ]
